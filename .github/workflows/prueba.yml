@@ -1,0 +1,12 @@
+name: Prueba de Actions
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/prueba.yml]
+permissions: {}
+jobs:
+  hola:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: echo "hola"

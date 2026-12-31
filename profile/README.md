@@ -6,7 +6,7 @@
 
 Pale Ember Studios es una iniciativa personal de [Jesús Santoyo](https://github.com/edbanshee), en México. No es una empresa registrada, sino un proyecto independiente de software abierto, desarrollado con asistencia de IA.
 
-¿Encontraste un error? Abre un *issue* en el repositorio del proyecto o escribe a [soporte@paleemberstudios.com](mailto:soporte@paleemberstudios.com).
+¿Encontraste un error? Abre un *issue* en el repositorio del proyecto o escribe a [support@paleemberstudios.com](mailto:support@paleemberstudios.com).
 
 ---
 
